@@ -3,3 +3,5 @@
 /pami.egg-info
 /build
 /dist
+config.bat
+node_modules
